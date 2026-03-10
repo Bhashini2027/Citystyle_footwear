@@ -1,0 +1,14 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+class Main$Brand {
+   String id;
+   String name;
+
+   Main$Brand(String var1, String var2) {
+      this.id = var1;
+      this.name = var2;
+   }
+
+   public String toString() {
+      return this.name;
+   }
+}
